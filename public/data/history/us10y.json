@@ -8,7 +8,7 @@
     "unit": "percent",
     "minExclusive": 0
   },
-  "generatedAt": "2026-11-29T16:40:46.562Z",
+  "generatedAt": "2026-12-02T05:19:33.065Z",
   "resolution": {
     "beforeCurrentYear": "monthly",
     "currentYear": "weekly",
@@ -4004,6 +4004,11 @@
       "date": "2026-07-20",
       "value": 4.69,
       "observedAt": "2026-07-24"
+    },
+    {
+      "date": "2026-11-30",
+      "value": 4.93,
+      "observedAt": "2026-11-30"
     }
   ],
   "unavailableBuckets": [
@@ -4272,6 +4277,8 @@
     "2026-11-26",
     "2026-11-27",
     "2026-11-28",
-    "2026-11-29"
+    "2026-11-29",
+    "2026-12-01",
+    "2026-12-02"
   ]
 }

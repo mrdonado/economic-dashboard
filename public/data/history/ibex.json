@@ -7,7 +7,7 @@
     "symbol": "^IBEX",
     "unit": "index points"
   },
-  "generatedAt": "2026-11-29T16:40:40.587Z",
+  "generatedAt": "2026-12-02T05:19:27.970Z",
   "resolution": {
     "beforeCurrentYear": "monthly",
     "currentYear": "weekly",
@@ -2563,6 +2563,16 @@
       "date": "2026-11-27",
       "value": 19386.599609375,
       "observedAt": "2026-11-27"
+    },
+    {
+      "date": "2026-11-30",
+      "value": 19394.099609375,
+      "observedAt": "2026-11-30"
+    },
+    {
+      "date": "2026-12-01",
+      "value": 19469.30078125,
+      "observedAt": "2026-12-01"
     }
   ],
   "unavailableBuckets": [
@@ -3119,6 +3129,7 @@
     "2026-11-21",
     "2026-11-22",
     "2026-11-28",
-    "2026-11-29"
+    "2026-11-29",
+    "2026-12-02"
   ]
 }
