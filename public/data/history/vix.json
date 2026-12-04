@@ -7,7 +7,7 @@
     "symbol": "^VIX",
     "unit": "index points"
   },
-  "generatedAt": "2026-12-02T05:19:27.461Z",
+  "generatedAt": "2026-12-04T16:36:45.117Z",
   "resolution": {
     "beforeCurrentYear": "monthly",
     "currentYear": "weekly",
@@ -2783,6 +2783,16 @@
       "date": "2026-12-01",
       "value": 19.260000228881836,
       "observedAt": "2026-12-01"
+    },
+    {
+      "date": "2026-12-03",
+      "value": 18.459999084472656,
+      "observedAt": "2026-12-03"
+    },
+    {
+      "date": "2026-12-04",
+      "value": 20.40999984741211,
+      "observedAt": "2026-12-04"
     }
   ],
   "unavailableBuckets": [
