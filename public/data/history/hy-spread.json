@@ -7,7 +7,7 @@
     "symbol": "BAMLH0A0HYM2",
     "unit": "percentage points"
   },
-  "generatedAt": "2026-12-04T16:36:50.652Z",
+  "generatedAt": "2026-12-05T16:46:07.569Z",
   "resolution": {
     "beforeCurrentYear": "monthly",
     "currentYear": "weekly",
@@ -1344,6 +1344,7 @@
     "2026-11-29",
     "2026-12-01",
     "2026-12-02",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-05"
   ]
 }

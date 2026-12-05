@@ -7,7 +7,7 @@
     "symbol": "^NDX",
     "unit": "index points"
   },
-  "generatedAt": "2026-12-04T16:36:45.083Z",
+  "generatedAt": "2026-12-05T16:45:58.779Z",
   "resolution": {
     "beforeCurrentYear": "monthly",
     "currentYear": "weekly",
@@ -3344,6 +3344,7 @@
     "2026-11-26",
     "2026-11-28",
     "2026-11-29",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-05"
   ]
 }

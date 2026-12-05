@@ -7,7 +7,7 @@
     "symbol": "DX-Y.NYB",
     "unit": "index points"
   },
-  "generatedAt": "2026-12-04T16:36:45.166Z",
+  "generatedAt": "2026-12-05T16:45:59.005Z",
   "resolution": {
     "beforeCurrentYear": "monthly",
     "currentYear": "weekly",
@@ -4220,6 +4220,7 @@
     "2026-11-22",
     "2026-11-26",
     "2026-11-28",
-    "2026-11-29"
+    "2026-11-29",
+    "2026-12-05"
   ]
 }
