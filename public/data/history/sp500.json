@@ -7,7 +7,7 @@
     "symbol": "^GSPC",
     "unit": "index points"
   },
-  "generatedAt": "2026-12-05T16:45:58.707Z",
+  "generatedAt": "2026-12-06T16:45:57.978Z",
   "resolution": {
     "beforeCurrentYear": "monthly",
     "currentYear": "weekly",
@@ -5061,6 +5061,7 @@
     "2026-11-28",
     "2026-11-29",
     "2026-12-02",
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-06"
   ]
 }
