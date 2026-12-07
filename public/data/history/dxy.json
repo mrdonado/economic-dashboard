@@ -7,7 +7,7 @@
     "symbol": "DX-Y.NYB",
     "unit": "index points"
   },
-  "generatedAt": "2026-12-06T16:45:58.139Z",
+  "generatedAt": "2026-12-07T21:19:01.445Z",
   "resolution": {
     "beforeCurrentYear": "monthly",
     "currentYear": "weekly",
@@ -3933,6 +3933,11 @@
       "date": "2026-12-04",
       "value": 104.84700012207031,
       "observedAt": "2026-12-04"
+    },
+    {
+      "date": "2026-12-07",
+      "value": 104.66899871826172,
+      "observedAt": "2026-12-07"
     }
   ],
   "unavailableBuckets": [
