@@ -8,7 +8,7 @@
     "unit": "percent",
     "transform": "yoy"
   },
-  "generatedAt": "2026-12-07T21:19:12.617Z",
+  "generatedAt": "2026-12-08T19:58:21.132Z",
   "resolution": {
     "beforeCurrentYear": "monthly",
     "currentYear": "weekly",
@@ -4756,6 +4756,7 @@
     "2026-12-04",
     "2026-12-05",
     "2026-12-06",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
   ]
 }

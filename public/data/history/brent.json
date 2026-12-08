@@ -7,7 +7,7 @@
     "symbol": "BZ=F",
     "unit": "USD/barrel"
   },
-  "generatedAt": "2026-12-07T21:19:00.930Z",
+  "generatedAt": "2026-12-08T19:58:16.035Z",
   "resolution": {
     "beforeCurrentYear": "monthly",
     "currentYear": "weekly",
@@ -1748,6 +1748,11 @@
       "date": "2026-12-07",
       "value": 89.58999633789062,
       "observedAt": "2026-12-07"
+    },
+    {
+      "date": "2026-12-08",
+      "value": 90.5,
+      "observedAt": "2026-12-08"
     }
   ],
   "unavailableBuckets": [

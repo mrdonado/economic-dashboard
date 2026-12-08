@@ -7,7 +7,7 @@
     "symbol": "HG=F",
     "unit": "USD/pound"
   },
-  "generatedAt": "2026-12-07T21:19:01.141Z",
+  "generatedAt": "2026-12-08T19:58:16.226Z",
   "resolution": {
     "beforeCurrentYear": "monthly",
     "currentYear": "weekly",
@@ -2163,6 +2163,11 @@
       "date": "2026-12-07",
       "value": 5.579500198364258,
       "observedAt": "2026-12-07"
+    },
+    {
+      "date": "2026-12-08",
+      "value": 5.580999851226807,
+      "observedAt": "2026-12-08"
     }
   ],
   "unavailableBuckets": [

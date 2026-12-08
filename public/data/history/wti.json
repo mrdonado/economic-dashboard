@@ -7,7 +7,7 @@
     "symbol": "CL=F",
     "unit": "USD/barrel"
   },
-  "generatedAt": "2026-12-07T21:19:01.197Z",
+  "generatedAt": "2026-12-08T19:58:16.311Z",
   "resolution": {
     "beforeCurrentYear": "monthly",
     "currentYear": "weekly",
@@ -2163,6 +2163,11 @@
       "date": "2026-12-07",
       "value": 81.33999633789062,
       "observedAt": "2026-12-07"
+    },
+    {
+      "date": "2026-12-08",
+      "value": 82.04000091552734,
+      "observedAt": "2026-12-08"
     }
   ],
   "unavailableBuckets": [
