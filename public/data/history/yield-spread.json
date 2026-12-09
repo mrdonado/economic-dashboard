@@ -7,7 +7,7 @@
     "symbol": "T10Y2Y",
     "unit": "percentage points"
   },
-  "generatedAt": "2026-12-08T19:58:20.611Z",
+  "generatedAt": "2026-12-09T23:00:31.918Z",
   "resolution": {
     "beforeCurrentYear": "monthly",
     "currentYear": "weekly",
@@ -3168,6 +3168,11 @@
       "date": "2026-12-03",
       "value": 0.22,
       "observedAt": "2026-12-03"
+    },
+    {
+      "date": "2026-12-09",
+      "value": 0.14,
+      "observedAt": "2026-12-09"
     }
   ],
   "unavailableBuckets": [
