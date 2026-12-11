@@ -7,7 +7,7 @@
     "symbol": "^GSPC",
     "unit": "index points"
   },
-  "generatedAt": "2026-12-09T23:00:19.234Z",
+  "generatedAt": "2026-12-11T01:00:06.593Z",
   "resolution": {
     "beforeCurrentYear": "monthly",
     "currentYear": "weekly",
@@ -4998,6 +4998,11 @@
       "date": "2026-12-09",
       "value": 7258.06982421875,
       "observedAt": "2026-12-09"
+    },
+    {
+      "date": "2026-12-10",
+      "value": 7046.56982421875,
+      "observedAt": "2026-12-10"
     }
   ],
   "unavailableBuckets": [
@@ -5077,6 +5082,7 @@
     "2026-11-29",
     "2026-12-02",
     "2026-12-05",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-11"
   ]
 }
