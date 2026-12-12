@@ -7,7 +7,7 @@
     "symbol": "FNG",
     "unit": "0-100 index"
   },
-  "generatedAt": "2026-12-11T01:00:07.222Z",
+  "generatedAt": "2026-12-12T01:04:06.782Z",
   "resolution": {
     "beforeCurrentYear": "monthly",
     "currentYear": "weekly",
@@ -1308,6 +1308,11 @@
       "date": "2026-12-11",
       "value": 5,
       "observedAt": "2026-12-11"
+    },
+    {
+      "date": "2026-12-12",
+      "value": 7,
+      "observedAt": "2026-12-12"
     }
   ],
   "unavailableBuckets": [
