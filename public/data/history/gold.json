@@ -7,7 +7,7 @@
     "symbol": "GC=F",
     "unit": "USD/troy ounce"
   },
-  "generatedAt": "2026-12-15T04:22:44.202Z",
+  "generatedAt": "2026-12-16T03:24:28.596Z",
   "resolution": {
     "beforeCurrentYear": "monthly",
     "currentYear": "weekly",
@@ -2193,6 +2193,11 @@
       "date": "2026-12-15",
       "value": 3715.60009765625,
       "observedAt": "2026-12-15"
+    },
+    {
+      "date": "2026-12-16",
+      "value": 3711.60009765625,
+      "observedAt": "2026-12-16"
     }
   ],
   "unavailableBuckets": [
