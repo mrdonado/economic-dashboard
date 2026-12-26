@@ -7,7 +7,7 @@
     "symbol": "BAMLH0A0HYM2",
     "unit": "percentage points"
   },
-  "generatedAt": "2026-12-18T14:38:24.739Z",
+  "generatedAt": "2026-12-26T19:11:21.031Z",
   "resolution": {
     "beforeCurrentYear": "monthly",
     "currentYear": "weekly",
@@ -338,6 +338,21 @@
       "date": "2026-12-03",
       "value": 3.48,
       "observedAt": "2026-12-03"
+    },
+    {
+      "date": "2026-12-21",
+      "value": 3.57,
+      "observedAt": "2026-12-21"
+    },
+    {
+      "date": "2026-12-22",
+      "value": 3.58,
+      "observedAt": "2026-12-22"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 3.55,
+      "observedAt": "2026-12-23"
     }
   ],
   "unavailableBuckets": [
@@ -1358,6 +1373,9 @@
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26"
   ]
 }
