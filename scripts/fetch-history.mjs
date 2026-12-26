@@ -9,6 +9,7 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { eiaObservations } from './eia-history.mjs'
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
 const OUTPUT_DIR = join(ROOT, 'public', 'data', 'history')
@@ -17,7 +18,7 @@ const TODAY = isoDate(new Date())
 
 // Yahoo Finance supplies traded instruments. FRED supplies the liquidity proxy;
 // Alternative.me supplies crypto sentiment; the SPR series comes directly from
-// the EIA's public weekly-stocks API.
+// the EIA's public weekly history table.
 const SERIES = [
   { id: 'brent', label: 'Brent crude', source: 'yahoo', symbol: 'BZ=F', unit: 'USD/barrel' },
   { id: 'gold', label: 'Gold', source: 'yahoo', symbol: 'GC=F', unit: 'USD/troy ounce' },
@@ -39,7 +40,7 @@ const SERIES = [
   { id: 'cpi-yoy', label: 'US CPI YoY', source: 'fred', symbol: 'CPIAUCSL', unit: 'percent', transform: 'yoy' },
   { id: 'unemployment', label: 'US unemployment rate', source: 'fred', symbol: 'UNRATE', unit: 'percent' },
   { id: 'hy-spread', label: 'US high-yield credit spread', source: 'fred', symbol: 'BAMLH0A0HYM2', unit: 'percentage points' },
-  { id: 'oil-reserves', label: 'US Strategic Petroleum Reserve', source: 'eia', symbol: 'WCSSTUS1', unit: 'million barrels' },
+  { id: 'oil-reserves', label: 'US Strategic Petroleum Reserve', source: 'eia', symbol: 'WCSSTUS1', unit: 'thousand barrels' },
 ]
 
 function isoDate(date) {
@@ -126,24 +127,6 @@ async function fredObservations(series, from) {
     .filter((point) => point.date >= from && validValueFor(series, point.value))
 }
 
-async function eiaObservations(symbol, from) {
-  const params = new URLSearchParams({
-    api_key: 'DEMO_KEY',
-    frequency: 'weekly',
-    'data[0]': 'value',
-    'facets[series][]': symbol,
-    start: from,
-    length: '5000',
-    'sort[0][column]': 'period',
-    'sort[0][direction]': 'asc',
-  })
-  const response = await fetch(`https://api.eia.gov/v2/petroleum/stoc/wstk/data/?${params}`)
-  if (!response.ok) throw new Error(`EIA request failed (${response.status}) for ${symbol}`)
-  const payload = await response.json()
-  return (payload.response?.data ?? []).map((point) => ({ date: point.period, value: Number(point.value) }))
-    .filter((point) => Number.isFinite(point.value))
-}
-
 async function alternativeMeObservations(_symbol, from) {
   const response = await fetch('https://api.alternative.me/fng/?limit=0&format=json')
   if (!response.ok) throw new Error(`Alternative.me request failed (${response.status})`)
@@ -169,8 +152,9 @@ async function updateSeries(series) {
   const points = new Map(existing.points.filter((point) => validValueFor(series, point.value)).map((point) => [point.date, point]))
   const unavailable = new Set(existing.unavailableBuckets ?? [])
   const missing = new Set(ALL_BUCKETS.filter((bucket) => !points.has(bucket) && !unavailable.has(bucket)))
+  const isEia = series.source === 'eia'
 
-  if (missing.size === 0) {
+  if (missing.size === 0 && !isEia) {
     if (JSON.stringify(existing.series) !== JSON.stringify(series)) {
       await writeFile(path, `${JSON.stringify({ ...existing, series, generatedAt: new Date().toISOString() }, null, 2)}\n`)
       console.log(`${series.id}: metadata updated`)
@@ -181,14 +165,31 @@ async function updateSeries(series) {
   }
 
   const from = [...missing].sort()[0]
-  console.log(`${series.id}: requesting ${missing.size} missing buckets from ${from}`)
+  console.log(isEia ? `${series.id}: requesting published weekly history`
+    : `${series.id}: requesting ${missing.size} missing buckets from ${from}`)
   const observed = series.source === 'yahoo' ? await yahooObservations(series.symbol, from)
     : series.source === 'fred' ? await fredObservations(series, from)
       : series.source === 'alternative-me' ? await alternativeMeObservations(series.symbol, from)
-        : await eiaObservations(series.symbol, from)
-  const found = compact(series, observed, missing)
-  for (const [bucket, point] of found) points.set(bucket, { date: bucket, value: point.value, observedAt: point.date })
-  for (const bucket of missing) if (!found.has(bucket)) unavailable.add(bucket)
+        : (await eiaObservations(series.symbol)).filter((point) => point.date <= TODAY)
+  // Weekly EIA observations are published after their observation date. Recover
+  // buckets previously marked unavailable, and leave unpublished dates pending.
+  const candidates = isEia ? new Set(ALL_BUCKETS.filter((bucket) => !points.has(bucket))) : missing
+  const found = compact(series, observed, candidates)
+  for (const [bucket, point] of found) {
+    points.set(bucket, { date: bucket, value: point.value, observedAt: point.date })
+    unavailable.delete(bucket)
+  }
+  let newUnavailable = 0
+  for (const bucket of missing) {
+    if (!found.has(bucket) && (!isEia || bucket <= (observed.at(-1)?.date ?? ''))) {
+      unavailable.add(bucket)
+      newUnavailable++
+    }
+  }
+  if (isEia && found.size === 0 && newUnavailable === 0 && JSON.stringify(existing.series) === JSON.stringify(series)) {
+    console.log(`${series.id}: no new published observations`)
+    return
+  }
 
   const output = {
     version: 1,
@@ -199,7 +200,7 @@ async function updateSeries(series) {
     unavailableBuckets: [...unavailable].sort(),
   }
   await writeFile(path, `${JSON.stringify(output, null, 2)}\n`)
-  console.log(`${series.id}: saved ${found.size} values; ${missing.size - found.size} unavailable buckets recorded`)
+  console.log(`${series.id}: saved ${found.size} values; ${newUnavailable} unavailable buckets recorded`)
 }
 
 await mkdir(OUTPUT_DIR, { recursive: true })
