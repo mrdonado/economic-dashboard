@@ -167,10 +167,22 @@ async function updateSeries(series) {
   const from = [...missing].sort()[0]
   console.log(isEia ? `${series.id}: requesting published weekly history`
     : `${series.id}: requesting ${missing.size} missing buckets from ${from}`)
-  const observed = series.source === 'yahoo' ? await yahooObservations(series.symbol, from)
-    : series.source === 'fred' ? await fredObservations(series, from)
-      : series.source === 'alternative-me' ? await alternativeMeObservations(series.symbol, from)
-        : (await eiaObservations(series.symbol)).filter((point) => point.date <= TODAY)
+  let observed
+  if (isEia) {
+    try {
+      observed = await eiaObservations(series.symbol)
+    } catch (error) {
+      const message = `${series.id}: ${error.message}. Keeping existing history.`
+      const warning = message.replaceAll('%', '%25').replaceAll('\r', '%0D').replaceAll('\n', '%0A')
+      console.warn(process.env.GITHUB_ACTIONS === 'true' ? `::warning::${warning}` : `Warning: ${message}`)
+      return
+    }
+    observed = observed.filter((point) => point.date <= TODAY)
+  } else {
+    observed = series.source === 'yahoo' ? await yahooObservations(series.symbol, from)
+      : series.source === 'fred' ? await fredObservations(series, from)
+        : await alternativeMeObservations(series.symbol, from)
+  }
   // Weekly EIA observations are published after their observation date. Recover
   // buckets previously marked unavailable, and leave unpublished dates pending.
   const candidates = isEia ? new Set(ALL_BUCKETS.filter((bucket) => !points.has(bucket))) : missing
