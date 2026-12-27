@@ -7,7 +7,7 @@
     "symbol": "^N225",
     "unit": "index points"
   },
-  "generatedAt": "2026-12-26T19:11:14.857Z",
+  "generatedAt": "2026-12-27T14:59:53.594Z",
   "resolution": {
     "beforeCurrentYear": "monthly",
     "currentYear": "weekly",
@@ -4540,6 +4540,7 @@
     "2026-12-10",
     "2026-12-12",
     "2026-12-13",
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-27"
   ]
 }
