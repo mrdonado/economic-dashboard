@@ -7,7 +7,7 @@
     "symbol": "^NDX",
     "unit": "index points"
   },
-  "generatedAt": "2026-12-27T14:59:53.427Z",
+  "generatedAt": "2026-12-28T18:27:11.413Z",
   "resolution": {
     "beforeCurrentYear": "monthly",
     "currentYear": "weekly",
@@ -2893,6 +2893,11 @@
       "date": "2026-12-24",
       "value": 28003.509765625,
       "observedAt": "2026-12-24"
+    },
+    {
+      "date": "2026-12-28",
+      "value": 27820.16015625,
+      "observedAt": "2026-12-28"
     }
   ],
   "unavailableBuckets": [
