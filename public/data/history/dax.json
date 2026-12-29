@@ -7,7 +7,7 @@
     "symbol": "^GDAXI",
     "unit": "index points"
   },
-  "generatedAt": "2026-12-28T18:27:11.632Z",
+  "generatedAt": "2026-12-29T16:10:17.614Z",
   "resolution": {
     "beforeCurrentYear": "monthly",
     "currentYear": "weekly",
@@ -2973,6 +2973,11 @@
       "date": "2026-12-28",
       "value": 26454.580078125,
       "observedAt": "2026-12-28"
+    },
+    {
+      "date": "2026-12-29",
+      "value": 26529.83984375,
+      "observedAt": "2026-12-29"
     }
   ],
   "unavailableBuckets": [

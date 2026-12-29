@@ -7,7 +7,7 @@
     "symbol": "^N225",
     "unit": "index points"
   },
-  "generatedAt": "2026-12-28T18:27:11.580Z",
+  "generatedAt": "2026-12-29T16:10:17.578Z",
   "resolution": {
     "beforeCurrentYear": "monthly",
     "currentYear": "weekly",
@@ -4313,6 +4313,11 @@
       "date": "2026-12-28",
       "value": 59947.26953125,
       "observedAt": "2026-12-28"
+    },
+    {
+      "date": "2026-12-29",
+      "value": 60755.80859375,
+      "observedAt": "2026-12-29"
     }
   ],
   "unavailableBuckets": [
