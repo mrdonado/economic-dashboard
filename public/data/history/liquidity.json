@@ -7,7 +7,7 @@
     "symbol": "M2SL",
     "unit": "billions USD"
   },
-  "generatedAt": "2026-12-30T15:43:50.565Z",
+  "generatedAt": "2026-12-31T15:56:03.526Z",
   "resolution": {
     "beforeCurrentYear": "monthly",
     "currentYear": "weekly",
@@ -4344,6 +4344,7 @@
     "2026-12-27",
     "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
   ]
 }

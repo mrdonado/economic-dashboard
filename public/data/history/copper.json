@@ -7,7 +7,7 @@
     "symbol": "HG=F",
     "unit": "USD/pound"
   },
-  "generatedAt": "2026-12-30T15:43:49.249Z",
+  "generatedAt": "2026-12-31T15:56:01.584Z",
   "resolution": {
     "beforeCurrentYear": "monthly",
     "currentYear": "weekly",
@@ -2892,6 +2892,7 @@
     "2026-12-12",
     "2026-12-25",
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-31"
   ]
 }

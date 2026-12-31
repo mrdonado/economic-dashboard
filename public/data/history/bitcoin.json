@@ -7,7 +7,7 @@
     "symbol": "BTC-USD",
     "unit": "USD"
   },
-  "generatedAt": "2026-12-30T15:43:49.859Z",
+  "generatedAt": "2026-12-31T15:56:02.724Z",
   "resolution": {
     "beforeCurrentYear": "monthly",
     "currentYear": "weekly",
@@ -1583,6 +1583,11 @@
       "date": "2026-12-30",
       "value": 48687.37109375,
       "observedAt": "2026-12-30"
+    },
+    {
+      "date": "2026-12-31",
+      "value": 49722.94921875,
+      "observedAt": "2026-12-31"
     }
   ],
   "unavailableBuckets": [
