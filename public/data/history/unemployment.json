@@ -7,7 +7,7 @@
     "symbol": "UNRATE",
     "unit": "percent"
   },
-  "generatedAt": "2026-12-31T15:56:05.219Z",
+  "generatedAt": "2027-01-01T16:18:27.796Z",
   "resolution": {
     "beforeCurrentYear": "monthly",
     "currentYear": "weekly",
@@ -4575,7 +4575,17 @@
       "observedAt": "2026-01-01"
     },
     {
+      "date": "2026-01-01",
+      "value": 4.3,
+      "observedAt": "2026-01-01"
+    },
+    {
       "date": "2026-01-26",
+      "value": 4.4,
+      "observedAt": "2026-02-01"
+    },
+    {
+      "date": "2026-02-01",
       "value": 4.4,
       "observedAt": "2026-02-01"
     },
@@ -4585,7 +4595,17 @@
       "observedAt": "2026-03-01"
     },
     {
+      "date": "2026-03-01",
+      "value": 4.3,
+      "observedAt": "2026-03-01"
+    },
+    {
       "date": "2026-03-30",
+      "value": 4.3,
+      "observedAt": "2026-04-01"
+    },
+    {
+      "date": "2026-04-01",
       "value": 4.3,
       "observedAt": "2026-04-01"
     },
@@ -4595,9 +4615,19 @@
       "observedAt": "2026-05-01"
     },
     {
+      "date": "2026-05-01",
+      "value": 4.3,
+      "observedAt": "2026-05-01"
+    },
+    {
       "date": "2026-06-01",
       "value": 4.2,
       "observedAt": "2026-06-01"
+    },
+    {
+      "date": "2026-07-01",
+      "value": 4.1,
+      "observedAt": "2026-07-01"
     }
   ],
   "unavailableBuckets": [
@@ -4777,6 +4807,7 @@
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
   ]
 }

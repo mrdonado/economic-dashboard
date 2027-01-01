@@ -7,7 +7,7 @@
     "symbol": "M2SL",
     "unit": "billions USD"
   },
-  "generatedAt": "2026-12-31T15:56:03.526Z",
+  "generatedAt": "2027-01-01T16:18:19.132Z",
   "resolution": {
     "beforeCurrentYear": "monthly",
     "currentYear": "weekly",
@@ -4040,8 +4040,18 @@
       "observedAt": "2026-01-01"
     },
     {
+      "date": "2026-01-01",
+      "value": 22386.7,
+      "observedAt": "2026-01-01"
+    },
+    {
       "date": "2026-01-26",
       "value": 22626.9,
+      "observedAt": "2026-02-01"
+    },
+    {
+      "date": "2026-02-01",
+      "value": 22572.3,
       "observedAt": "2026-02-01"
     },
     {
@@ -4050,14 +4060,34 @@
       "observedAt": "2026-03-01"
     },
     {
+      "date": "2026-03-01",
+      "value": 22613.9,
+      "observedAt": "2026-03-01"
+    },
+    {
       "date": "2026-03-30",
       "value": 22804.5,
+      "observedAt": "2026-04-01"
+    },
+    {
+      "date": "2026-04-01",
+      "value": 22728,
       "observedAt": "2026-04-01"
     },
     {
       "date": "2026-04-27",
       "value": 23052.3,
       "observedAt": "2026-05-01"
+    },
+    {
+      "date": "2026-05-01",
+      "value": 22980.7,
+      "observedAt": "2026-05-01"
+    },
+    {
+      "date": "2026-07-01",
+      "value": 23177.3,
+      "observedAt": "2026-07-01"
     }
   ],
   "unavailableBuckets": [
@@ -4345,6 +4375,7 @@
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
   ]
 }

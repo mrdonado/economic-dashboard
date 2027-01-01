@@ -7,7 +7,7 @@
     "symbol": "FNG",
     "unit": "0-100 index"
   },
-  "generatedAt": "2026-12-31T15:56:02.987Z",
+  "generatedAt": "2027-01-01T16:18:18.620Z",
   "resolution": {
     "beforeCurrentYear": "monthly",
     "currentYear": "weekly",
@@ -495,6 +495,11 @@
       "observedAt": "2026-01-01"
     },
     {
+      "date": "2026-01-01",
+      "value": 20,
+      "observedAt": "2026-01-01"
+    },
+    {
       "date": "2026-01-05",
       "value": 26,
       "observedAt": "2026-01-05"
@@ -515,6 +520,11 @@
       "observedAt": "2026-01-26"
     },
     {
+      "date": "2026-02-01",
+      "value": 14,
+      "observedAt": "2026-02-01"
+    },
+    {
       "date": "2026-02-02",
       "value": 14,
       "observedAt": "2026-02-02"
@@ -533,6 +543,11 @@
       "date": "2026-02-23",
       "value": 5,
       "observedAt": "2026-02-23"
+    },
+    {
+      "date": "2026-03-01",
+      "value": 14,
+      "observedAt": "2026-03-01"
     },
     {
       "date": "2026-03-02",
@@ -560,6 +575,11 @@
       "observedAt": "2026-03-30"
     },
     {
+      "date": "2026-04-01",
+      "value": 8,
+      "observedAt": "2026-04-01"
+    },
+    {
       "date": "2026-04-06",
       "value": 13,
       "observedAt": "2026-04-06"
@@ -578,6 +598,11 @@
       "date": "2026-04-27",
       "value": 47,
       "observedAt": "2026-04-27"
+    },
+    {
+      "date": "2026-05-01",
+      "value": 26,
+      "observedAt": "2026-05-01"
     },
     {
       "date": "2026-05-04",
@@ -623,6 +648,11 @@
       "date": "2026-06-29",
       "value": 12,
       "observedAt": "2026-06-29"
+    },
+    {
+      "date": "2026-07-01",
+      "value": 11,
+      "observedAt": "2026-07-01"
     },
     {
       "date": "2026-07-06",
@@ -1398,6 +1428,11 @@
       "date": "2026-12-31",
       "value": 19,
       "observedAt": "2026-12-31"
+    },
+    {
+      "date": "2027-01-01",
+      "value": 19,
+      "observedAt": "2027-01-01"
     }
   ],
   "unavailableBuckets": [
