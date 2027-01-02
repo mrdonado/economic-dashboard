@@ -7,7 +7,7 @@
     "symbol": "^GDAXI",
     "unit": "index points"
   },
-  "generatedAt": "2027-01-01T16:18:18.247Z",
+  "generatedAt": "2027-01-02T15:00:10.063Z",
   "resolution": {
     "beforeCurrentYear": "monthly",
     "currentYear": "weekly",
@@ -3516,6 +3516,7 @@
     "2026-12-26",
     "2026-12-27",
     "2026-12-31",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
   ]
 }

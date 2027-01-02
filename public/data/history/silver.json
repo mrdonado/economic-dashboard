@@ -7,7 +7,7 @@
     "symbol": "SI=F",
     "unit": "USD/troy ounce"
   },
-  "generatedAt": "2027-01-01T16:18:17.673Z",
+  "generatedAt": "2027-01-02T15:00:09.362Z",
   "resolution": {
     "beforeCurrentYear": "monthly",
     "currentYear": "weekly",
@@ -2924,6 +2924,7 @@
     "2026-12-26",
     "2026-12-27",
     "2026-12-31",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
   ]
 }
